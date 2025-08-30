@@ -14,6 +14,8 @@ public class LabClass
     private String timeAndDay;
     private ArrayList<Student> students;
     private int capacity;
+    private String send;
+    private int average;
     
     /**
      * Create a LabClass with a maximum number of enrolments. All other details
